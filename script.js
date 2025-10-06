@@ -1,34 +1,37 @@
     let index =0;
     const images =document.querySelectorAll("img");
 
-   
-for(let i=0;i<images.length;i++){
+  function showImage(){
+    // entire image hidden
+ for(let i=0;i<images.length;i++){
     images[i].style.display="none";
 
 }
+// only the first index image index =0 is shown
 images[index].style.display="inline-block";
     
+   
+  }
+
+ showImage();
+ 
+
 function nextImage(){
-    // Hide all
-for(let i=0;i<images.length;i++){
-    images[i].style.display="none";
-
-}
-
+// Hide all images
+ 
+showImage()
    index++;
 if(index>=images.length) index =0;
-    
-images[index].style.display="inline-block";
+
+  
+
 
 }
 
 function prevImage(){
     // Hide all
-    for(let i=0;i<images.length;i++){
-    images[i].style.display="none";
-
-}
+showImage();
     index--;
 if(index<0)index =images.length-1; 
- images[index].style.display="inline-block";
+    
 }
